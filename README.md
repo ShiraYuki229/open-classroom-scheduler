@@ -2,6 +2,8 @@
 
 A browser app that turns a curriculum file into a one-term timetable and shows why each course got its slot. Priority rules are visible and adjustable. Scheduling runs in the browser. Nothing is uploaded.
 
+Built with Grok Build.
+
 ## What you can do
 
 - Load a curriculum CSV. A sample file is included.
